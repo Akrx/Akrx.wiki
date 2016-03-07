@@ -1,0 +1,15 @@
+Akrx's scripts follow a strict format to keep everything both **consistent** and **readable**.
+
+Services must be identified using the **uppercase** convention, they should typically consist of three or fewer letters.
+
+![](http://i.imgur.com/pZKpgsm.png)
+
+Functions must be identified using the **camel case** convention, you should try to keep their names as short as possible, whilst still being coherent.
+
+![](http://i.imgur.com/J1ZEWe1.png)
+
+Variables must be identified using the **pascal case** convention, similarly to the function names, you should also try to keep them as short as possible whilst still being coherent.
+
+![](http://i.imgur.com/nhC1Gfp.png)
+
+You should regularly implement comments to explain what any given function is doing, but don't go overboard. Just one synopsis before you declare the function should be sufficient.

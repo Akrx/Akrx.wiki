@@ -12,4 +12,8 @@ Variables must be identified using the **pascal case** convention, similarly to 
 
 ![](http://i.imgur.com/nhC1Gfp.png)
 
+You should only follow the above rule if the variable is not already enclosed in a block of code, otherwise, resort to this.
+
+![](http://i.imgur.com/5p0zIZR.png)
+
 You should regularly implement comments to explain what any given function is doing, but don't go overboard. Just one synopsis before you declare the function should be sufficient.

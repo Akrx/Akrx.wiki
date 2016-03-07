@@ -17,3 +17,5 @@ You should only follow the above rule if the variable is not already enclosed in
 ![](http://i.imgur.com/5p0zIZR.png)
 
 You should regularly implement comments to explain what any given function is doing, but don't go overboard. Just one synopsis before you declare the function should be sufficient.
+
+Semicolons should also be used wherever possible.

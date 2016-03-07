@@ -12,7 +12,7 @@ Variables must be identified using the **pascal case** convention, similarly to 
 
 ![](http://i.imgur.com/nhC1Gfp.png)
 
-You should only follow the above rule if the variable is not already enclosed in a block of code, otherwise, resort to this.
+You should only follow the above rule if the variable is not already enclosed in a block of code, otherwise, resort to this. (note; don't actually follow the camel case convention, instead, use underscores and keep everything lowercase)
 
 ![](http://i.imgur.com/5p0zIZR.png)
 

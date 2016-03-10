@@ -21,3 +21,7 @@ You should regularly implement comments to explain what any given function is do
 Semicolons should also be used wherever possible.
 
 When defining a string, you should never use double quotation marks (" ") unless proven to be necessary, instead, you should use single quotation marks (' ').
+
+Scripts should typically start off with a comment regarding the group's name, just to clarify who created the script, followed by two more comments declaring 'areas' of specific interest, such as service and variable declaration, an example would be.
+
+![](http://i.imgur.com/LtYWWbY.png)
